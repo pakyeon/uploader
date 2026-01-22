@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Sensitive files (OAuth credentials)
+credentials.json
+client_secret*.json
+token.json
+
+# Environment variables
+.env
+
+# Logs
+logs/*.log
+
+# IDE
+.idea/
+.vscode/
